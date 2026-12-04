@@ -1,5 +1,9 @@
 # FerroTrack (`fl-github`)
 
+<p align="center">
+  <img src="docs/assets/ferrotrack-hero.jpg" alt="FerroTrack records and review illustration" width="100%" />
+</p>
+
 **Two-tier records and findings tracking for FerroLoop: GitHub Issues as the GitHub tier, an append-only `fl/ledger` branch for gate-run, attempt and decision evidence, and the pull-request REST client behind tiered PR governance.**
 
 FerroTrack is an independent sub-product of the [FerroLoop](https://github.com/Artificial-Humanity/FerroLoop) suite, published here as the `fl-github` crate. It is the only FerroLoop crate that talks to GitHub. It is a library: the `fl` command-line tool, the gate engine, the local store and the pure policy engine live in the FerroLoop repository, and the documents in [docs/](docs/) describe the behavior of `fl` commands (`fl github ...`, `fl record ...`) that use this crate.
